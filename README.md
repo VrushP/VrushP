@@ -26,7 +26,7 @@ ETL Pipelines · Machine Learning · Data Cleaning · Statistical Analysis · Da
 |---|---|---|
 | [Bank Customer Churn Prediction](https://www.kaggle.com/code/vrushtipatil/bank-customer-churn-what-makes-customers-leave/edit) | Classification model predicting customer churn to support retention strategy | Python · Scikit-learn · Pandas |
 | [Mental Health in Tech](https://www.kaggle.com/code/vrushtipatil/mental-health-in-tech-ea/edit) | EDA on mental health factors across the tech industry | Python · Pandas · Seaborn |
-| [World Happiness Analysis](https://www.kaggle.com/code/vrushtipatil/world-happiness-what-makes-countries-happy/edit) | Statistical analysis of global happiness drivers across countries | Python · Pandas · Matplotlib |
+| [World Happiness Analysis](https://www.kaggle.com/code/vrushtipatil/world-happiness-what-makes-countries-happy/edit) | Statistical analysis of global happiness drivers across countries | Python · Pandas · Matplotlib · Tableau | [📊 Live Dashboard] https://public.tableau.com/app/profile/vrushti.patil/viz/WorldHappinessCharts_17812227280080/Dashboard1?publish=yes |
 | Heart Disease Prediction System| End-to-end ML pipeline achieving 97% model accuracy | Python · Scikit-learn · Pandas |
 
 ---
